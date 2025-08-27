@@ -1,0 +1,61 @@
+/* :root {
+  --default: 22px;
+  --primary-color: rebeccapurple;
+  --temp: calc(var(--default) + (var(--default) * 0.1));
+  --child: 2;
+}
+
+.ball {
+  width: var(--default);
+  height: var(--default);
+
+  border: 1px solid #000;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+}
+
+.balls {
+  display: flex;
+  gap: 5px;
+}
+
+.ball:nth-child(2) {
+  width: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+  height: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+}
+
+.ball:nth-child(3) {
+  --child: 3;
+  width: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+  height: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+}
+
+.ball:nth-child(4) {
+  --child: 4;
+  width: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+  height: calc(var(--default) + (var(--default) * (var(--child) / 10)));
+} */
+
+:root {
+  --default: 20px;
+  --primary-color: rebeccapurple;
+}
+
+div {
+  padding: var(--default);
+  border: 1px solid var(--primary-color);
+}
+
+span {
+  border: 1px solid red;
+  padding: 2px;
+}
+
+/* (espacio) -> hijo lejano
+> -> hijo directo
++ -> hermano
+~ -> hermano lejano */
+
+.inicio ~ div {
+  color: green;
+}
